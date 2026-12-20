@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Godwin Dev — Web Developer</title>
+<style>
+  :root {
+    --yellow: #FFD400;
+    --bg: #0d0d0d;
+    --card: #161616;
+    --text: #f2f2f2;
+    --muted: #9a9a9a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 24px 18px 60px;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  header {
+    padding: 28px 0 36px;
+    border-bottom: 2px solid var(--yellow);
+  }
+  .tag {
+    display: inline-block;
+    background: var(--yellow);
+    color: #000;
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-size: 2rem;
+    line-height: 1.15;
+    font-weight: 800;
+  }
+  h1 span { color: var(--yellow); }
+  header p {
+    color: var(--muted);
+    margin-top: 10px;
+    font-size: 0.98rem;
+  }
+  section { padding: 34px 0; border-bottom: 1px solid #222; }
+  h2 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--yellow);
+    margin-bottom: 16px;
+    font-weight: 700;
+  }
+  p.about { color: #d6d6d6; font-size: 1rem; }
+  .skills {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .skill {
+    background: var(--card);
+    border: 1px solid #262626;
+    border-left: 3px solid var(--yellow);
+    padding: 12px 14px;
+    border-radius: 6px;
+    font-size: 0.92rem;
+    font-weight: 600;
+  }
+  .project {
+    background: var(--card);
+    border: 1px solid #262626;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+  }
+  .project h3 {
+    font-size: 1.02rem;
+    margin-bottom: 4px;
+  }
+  .project h3::before {
+    content: "▸ ";
+    color: var(--yellow);
+  }
+  .project p {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .project .stack {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 0.75rem;
+    color: var(--yellow);
+    letter-spacing: 0.5px;
+  }
+  .contact a {
+    display: inline-block;
+    background: var(--yellow);
+    color: #000;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    margin: 4px 8px 4px 0;
+  }
+  .contact a.ghost {
+    background: transparent;
+    color: var(--yellow);
+    border: 2px solid var(--yellow);
+  }
+  footer {
+    padding-top: 28px;
+    color: #555;
+    font-size: 0.8rem;
+    text-align: center;
+  }
+  footer span { color: var(--yellow); }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="tag">Web Developer</div>
+    <h1>I'm <span>Godwin Dev</span><br>I build things for the web.</h1>
+    <p>Front-end &amp; back-end developer — turning ideas into fast, clean, working websites.</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p class="about">
+      I'm Godwin, a web developer who loves building clean, responsive and
+      user-friendly websites. I focus on writing simple, maintainable code and
+      delivering interfaces that look good on every screen — especially on mobile.
+      Whether it's a landing page, a portfolio, or a full web app, I enjoy turning
+      problems into working products.
+    </p>
+  </section>
+
+  <section>
+    <h2>What I Can Do</h2>
+    <div class="skills">
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3 / Responsive</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">API Integration</div>
+      <div class="skill">Git &amp; GitHub</div>
+      <div class="skill">UI / UX Basics</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <p>A personal portfolio built with clean HTML, CSS and JavaScript — fully responsive and mobile-first.</p>
+      <span class="stack">HTML · CSS · JS</span>
+    </div>
+    <div class="project">
+      <h3>Landing Page</h3>
+      <p>A modern, conversion-focused landing page with smooth layout and yellow accent branding.</p>
+      <span class="stack">HTML · CSS</span>
+    </div>
+    <div class="project">
+      <h3>Web App</h3>
+      <p>A small interactive web application using JavaScript and API data.</p>
+      <span class="stack">JS · API</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <div class="contact">
+      <a href="mailto:you@email.com">Email Me</a>
+      <a class="ghost" href="https://github.com/yourusername">GitHub</a>
+    </div>
+  </section>
+
+  <footer>
+    Built by <span>Godwin Dev</span> · <span id="year"></span>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
